@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.5 · 2026-12-22
+- Copia de seguridad de primera en la Ayuda: guarda el brillo que aprendió, el panel, las notas y las opciones, y comprueba que se puede leer. Las copias viejas también sirven.
+- En un teléfono nuevo se recupera desde la bienvenida.
+- Los ajustes del panel abren cada página desde arriba.
+
 ## 1.4 · 2026-12-22
 - El sol de la portada crece con el brillo.
 
