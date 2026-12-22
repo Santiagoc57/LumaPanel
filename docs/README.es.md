@@ -35,7 +35,7 @@ curva de brillo que dibujas una vez. Las dos viven en el mismo APK (paquete `com
 | **Notas** | «📌 Fijar en Luma» desde cualquier texto seleccionado o Compartir: la nota queda en el panel y en el widget hasta que la quites. |
 | **Capturas** | Deslizar tres dedos hacia abajo (Shizuku) y una tarjeta para recortar, compartir o mandar a la papelera. |
 | **Atenuador nocturno** | Capa negra o ámbar para cuando el brillo mínimo sigue siendo mucho. |
-| **Modo banco** | Apaga el servicio de accesibilidad del panel para que abran las apps de bancos y deja una notificación para volver a activarlo. |
+| **Modo banco** | Apaga el servicio de accesibilidad del panel por 10 minutos para que abran las apps de bancos y vuelve solo. Sin el permiso de adb, una notificación avisa para activarlo. |
 
 ### Luma Control (brillo)
 
@@ -71,7 +71,7 @@ flowchart LR
 ```
 
 El servicio de accesibilidad solo se usa para dibujar el panel y pulsar los interruptores que tocas. El control de
-brillo no necesita internet ni root.
+brillo no necesita internet ni root. Solo se conecta para ver si hay versión nueva.
 
 ## Compilar
 

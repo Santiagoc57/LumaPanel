@@ -35,7 +35,7 @@ curve you draw once. Both live in the same APK (package `com.lumacontrol.android
 | **Notes** | "📌 Pin to Luma" from any text selection or Share: the note stays in the panel and on the widget until you dismiss it. |
 | **Screenshots** | Three-finger swipe down (Shizuku), then a card to crop, share or send to the trash. |
 | **Night dimmer** | A black or amber layer for when the minimum brightness is still too bright. |
-| **Bank mode** | Switches the panel's accessibility service off so banking apps open, and leaves a notification to turn it back on. |
+| **Bank mode** | Switches the panel's accessibility service off for 10 minutes so banking apps open, then turns it back on by itself. Without the adb permission, a notification asks you to do it. |
 
 ### Luma Control (brightness)
 
@@ -71,7 +71,7 @@ flowchart LR
 ```
 
 The accessibility service is used only to draw the panel and press the switches you tap. The brightness control
-needs no internet and no root.
+needs no internet and no root. It only connects to check for a new version.
 
 ## Build
 
