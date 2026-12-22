@@ -35,6 +35,7 @@ curve you draw once. Both live in the same APK (package `com.lumacontrol.android
 | **Notes** | "📌 Pin to Luma" from any text selection or Share: the note stays in the panel and on the widget until you dismiss it. |
 | **Screenshots** | Three-finger swipe down (Shizuku), then a card to crop, share or send to the trash. |
 | **Night dimmer** | A black or amber layer for when the minimum brightness is still too bright. |
+| **Bank mode** | Switches the panel's accessibility service off so banking apps open, and leaves a notification to turn it back on. |
 
 ### Luma Control (brightness)
 
@@ -43,6 +44,7 @@ curve you draw once. Both live in the same APK (package `com.lumacontrol.android
 | **Your own lux curve** | Light is filtered and turned into brightness with logarithmic interpolation, a speed limit and a dead band, so it never flickers. |
 | **Automatic or fixed** | Follow the light, or keep a percentage inside your limits. Profiles for **sleep** (Do Not Disturb + 5 %) and **cinema** (vibrate + 9 %). |
 | **Safe stop** | Stopping restores the previous brightness mode; *Recuperar brillo automático* fixes it if Android killed the app. |
+| **Welcome and help** | An animated first-run tour, how to use the app, what happens to your data, a way to share the app, and a button to erase everything. |
 
 ### Luma Audio
 
@@ -105,6 +107,8 @@ app/src/main/java/com/lumacontrol/android/
   Extras, ThreeFinger, Shot*Activity            night dimmer and screenshots
   PinActivity, ReminderReceiver                 notes and reminders
   Sh                                            Shizuku commands
+  BankMode                                      bank mode
+  WelcomeActivity, HelpActivity                 welcome, help and sharing
 ```
 
 ## Credits

@@ -35,6 +35,7 @@ curva de brillo que dibujas una vez. Las dos viven en el mismo APK (paquete `com
 | **Notas** | «📌 Fijar en Luma» desde cualquier texto seleccionado o Compartir: la nota queda en el panel y en el widget hasta que la quites. |
 | **Capturas** | Deslizar tres dedos hacia abajo (Shizuku) y una tarjeta para recortar, compartir o mandar a la papelera. |
 | **Atenuador nocturno** | Capa negra o ámbar para cuando el brillo mínimo sigue siendo mucho. |
+| **Modo banco** | Apaga el servicio de accesibilidad del panel para que abran las apps de bancos y deja una notificación para volver a activarlo. |
 
 ### Luma Control (brillo)
 
@@ -43,6 +44,7 @@ curva de brillo que dibujas una vez. Las dos viven en el mismo APK (paquete `com
 | **Tu propia curva de lux** | La luz se filtra y se convierte en brillo con interpolación logarítmica, límite de velocidad y banda muerta, para que nunca parpadee. |
 | **Automático o fijo** | Seguir la luz o mantener un porcentaje dentro de tus límites. Perfiles **dormir** (No molestar + 5 %) y **cine** (vibración + 9 %). |
 | **Detener seguro** | Al detener se restaura el modo anterior; *Recuperar brillo automático* lo arregla si Android cerró la app. |
+| **Bienvenida y ayuda** | Un recorrido animado la primera vez, cómo se usa, qué pasa con tus datos, pasarle la app a alguien y un botón para borrar todo. |
 
 ### Luma Audio
 
@@ -106,6 +108,8 @@ app/src/main/java/com/lumacontrol/android/
   Extras, ThreeFinger, Shot*Activity            atenuador y capturas
   PinActivity, ReminderReceiver                 notas y recordatorios
   Sh                                            comandos por Shizuku
+  BankMode                                      modo banco
+  WelcomeActivity, HelpActivity                 bienvenida, ayuda y compartir
 ```
 
 ## Créditos
