@@ -1,5 +1,8 @@
 # Cambios
 
+## 1.4 · 2026-12-22
+- El sol de la portada crece con el brillo.
+
 ## 1.3.1 · 2026-12-22
 - Modo banco: la cuenta regresiva y sus botones salen arriba, y siguen ahí después de actualizar.
 
