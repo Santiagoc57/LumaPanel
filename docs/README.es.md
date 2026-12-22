@@ -1,15 +1,12 @@
-<div align="center">
-  <img src="banner.svg" alt="Luma Panel" width="880">
-  <p><sub><a href="../README.md">🇺🇸 English</a> · <strong>🇪🇸 Español</strong></sub></p>
-  <p>
-    <a href="https://github.com/Santiagoc57/LumaPanel/actions"><img src="https://github.com/Santiagoc57/LumaPanel/actions/workflows/build.yml/badge.svg" alt="Compilación"></a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="Android 8.0+">
-    <img src="https://img.shields.io/badge/Java-sin%20Kotlin%20ni%20Compose-f89820?logo=openjdk&logoColor=white" alt="Java">
-    <img src="https://img.shields.io/badge/sin%20root-Shizuku%20opcional-6d28d9" alt="Sin root">
-    <a href="../LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-green" alt="MIT"></a>
-  </p>
-  <p><strong>Luma Control para Android: una persiana de notificaciones propia (Luma Panel), brillo adaptativo que sigue tu curva y Luma Audio, en una app pequeña sin anuncios, sin cuentas y sin rastreadores.</strong></p>
-</div>
+# Luma Control
+
+Agrupa notificaciones y ajusta el brillo de la pantalla.
+
+**[Cómo empezar](#compilar)** · [English](../README.md) · [Contacto](https://github.com/Santiagoc57/LumaPanel/issues/new?title=Contacto%20%7C%20Luma%20Control) · [![CI](https://github.com/Santiagoc57/LumaPanel/actions/workflows/build.yml/badge.svg)](https://github.com/Santiagoc57/LumaPanel/actions/workflows/build.yml)
+
+**Primera prueba.** Instala la app de Android y revisa los permisos de cada función. Prueba la agrupación con notificaciones ficticias antes de dar acceso en tu teléfono habitual.
+
+<img src="assets/social-preview.png" width="480" alt="Luma Control · Android · Notifications">
 
 La persiana de Android está llena y es igual en todos los teléfonos; su brillo adaptativo aprende lento y cambia de
 opinión todo el tiempo. **Luma Panel** la reemplaza por una más limpia que agrupa las notificaciones, te deja
@@ -116,3 +113,11 @@ app/src/main/java/com/lumacontrol/android/
 La separación *Nuevas / Anteriores*, las pilas y la píldora «en curso» se inspiran en
 [Chronotif](https://github.com/nagarete/chronotif) de nagarete (GPL-3.0). No se copió código.
 API de [Shizuku](https://github.com/RikkaApps/Shizuku) (Apache 2.0). Licencia del código: [MIT](../LICENSE).
+
+## Contacto y colaboración
+
+¿Te interesa Luma Control o quieres colaborar? [No dudes en contactarme por GitHub](https://github.com/Santiagoc57/LumaPanel/issues/new?title=Contacto%20%7C%20Luma%20Control).
+
+[Reporta un error](https://github.com/Santiagoc57/LumaPanel/issues/new?template=bug.md) o [propón una mejora](https://github.com/Santiagoc57/LumaPanel/issues/new?template=feature.md). Para empezar, prueba la guía y envía una corrección con el paso que te generó dudas.
+
+Los reportes son públicos. Omite datos personales y credenciales. Si te resultó útil, puedes dejar una estrella o [ver mis otros proyectos](https://github.com/Santiagoc57?tab=repositories).

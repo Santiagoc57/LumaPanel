@@ -1,15 +1,12 @@
-<div align="center">
-  <img src="docs/banner.svg" alt="Luma Panel" width="880">
-  <p><sub><strong>🇺🇸 English</strong> · <a href="docs/README.es.md">🇪🇸 Español</a></sub></p>
-  <p>
-    <a href="https://github.com/Santiagoc57/LumaPanel/actions"><img src="https://github.com/Santiagoc57/LumaPanel/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="Android 8.0+">
-    <img src="https://img.shields.io/badge/Java-no%20Kotlin%2C%20no%20Compose-f89820?logo=openjdk&logoColor=white" alt="Java">
-    <img src="https://img.shields.io/badge/no%20root-Shizuku%20optional-6d28d9" alt="No root">
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
-  </p>
-  <p><strong>Luma Control for Android: a notification shade of its own (Luma Panel), adaptive brightness that follows your curve, and Luma Audio, in one small app with no ads, no accounts and no trackers.</strong></p>
-</div>
+# Luma Control
+
+Group notifications and tune screen brightness.
+
+**[Get started](#build)** · [Español](docs/README.es.md) · [Contact](https://github.com/Santiagoc57/LumaPanel/issues/new?title=Contact%20%7C%20Luma%20Control) · [![CI](https://github.com/Santiagoc57/LumaPanel/actions/workflows/build.yml/badge.svg)](https://github.com/Santiagoc57/LumaPanel/actions/workflows/build.yml)
+
+**Try it.** Install the Android app and review the permissions for each feature. Try grouping test notifications before granting access on your everyday phone.
+
+<img src="docs/assets/social-preview.png" width="480" alt="Luma Control · Android · Notifications">
 
 Android's notification shade is crowded and the same on every phone; its adaptive brightness learns slowly and keeps
 changing its mind. **Luma Panel** replaces the shade with a cleaner one that groups notifications, lets you reply,
@@ -115,3 +112,11 @@ app/src/main/java/com/lumacontrol/android/
 The *New / Earlier* split, stacks and the "ongoing" pill are inspired by
 [Chronotif](https://github.com/nagarete/chronotif) by nagarete (GPL-3.0). No code was copied.
 [Shizuku](https://github.com/RikkaApps/Shizuku) API (Apache 2.0). Code license: [MIT](LICENSE).
+
+## Contact and contributions
+
+Interested in Luma Control or a collaboration? [Feel free to contact me on GitHub](https://github.com/Santiagoc57/LumaPanel/issues/new?title=Contact%20%7C%20Luma%20Control).
+
+[Report a bug](https://github.com/Santiagoc57/LumaPanel/issues/new?template=bug.md) or [suggest a feature](https://github.com/Santiagoc57/LumaPanel/issues/new?template=feature.md). For a first contribution, try the setup guide and send a correction for any step that was unclear.
+
+Issues are public. Leave out personal data and credentials. If this helped, consider a star or [explore my other projects](https://github.com/Santiagoc57?tab=repositories).
